@@ -1,0 +1,14 @@
+body {
+  font-family: "Sulphur Point", sans-serif;
+  font-weight: 400;
+}
+
+.sulphur-point-light {
+  font-weight: 300;
+}
+.sulphur-point-regular {
+  font-weight: 400;
+}
+.sulphur-point-bold {
+  font-weight: 700;
+}
